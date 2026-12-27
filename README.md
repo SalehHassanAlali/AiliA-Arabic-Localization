@@ -30,7 +30,7 @@
   <a href="#licenses">التراخيص</a>
 </p>
 
-<img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+<img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 
 </div>
 
@@ -51,7 +51,7 @@
 | عرض عربي سليم بالخط الأميري (`Amiri`) المتصل من اليمين إلى اليسار مع محاذاة الحوارات لليمين. | يعمل التعريب بالكامل في وضع عدم الاتصال بالإنترنت (**Offline Mode**) دون الحاجة لخدمات خارجية. |
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 </div>
 
 <a id="download"></a>
@@ -66,7 +66,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 </div>
 
 <a id="contents"></a>
@@ -103,7 +103,7 @@
 ```
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 </div>
 
 <a id="install"></a>
@@ -129,7 +129,7 @@
 > **تثبيت الخط:** لا تحتاج إلى تثبيت الخط الأميري على جهازك لأن ملف `Amiri.ttf` مدمج مباشرة مع التعريب.
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 </div>
 
 <a id="troubleshooting"></a>
@@ -162,7 +162,7 @@
 </details>
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
 </div>
 
 <a id="licenses"></a>
@@ -186,7 +186,7 @@
 > - **نحترم حقوق المطورين بالكامل:** في حال طلب مطور أو ناشر اللعبة إزالة هذا التعريب أو أي جزء منه، سنستجيب ونزيله فوراً دون أي تأخير.
 
 <div align="center">
-  <img src="assets/mirror-divider.svg" alt="فاصل مرايا AiliA" width="100%" />
+  <img src="assets/mirror-divider.png" alt="فاصل مرايا AiliA" width="100%" />
   <br />
   <sub>✦ Ail 🪞 liA — تعريب عربي بالخط الأميري ✦</sub>
 </div>
