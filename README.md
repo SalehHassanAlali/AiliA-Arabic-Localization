@@ -1,7 +1,7 @@
 <div align="center" dir="rtl">
 
 <a href="https://store.steampowered.com/app/1677100/AiliA/">
-  <img src="assets/ailia-cover.png" alt="غلاف لعبة AiliA الرسمي" width="85%" />
+  <img src="assets/ailia-arabic-banner.jpg" alt="تعريب لعبة AiliA الكامل" width="100%" />
 </a>
 
 <br />
