@@ -1,6 +1,8 @@
 <div align="center" dir="rtl">
 
-<img src="assets/ailia-banner.jpg" alt="بانر تعريب لعبة AiliA — عالم المرايا والانعكاسات" width="100%" />
+<a href="https://store.steampowered.com/app/1677100/AiliA/">
+  <img src="assets/ailia-cover.png" alt="غلاف لعبة AiliA الرسمي" width="85%" />
+</a>
 
 <br />
 
@@ -12,12 +14,16 @@
 
 <p>
   <a href="https://store.steampowered.com/app/1677100/AiliA/">
-    <img src="https://img.shields.io/badge/Steam-AiliA-1B4D4F?style=for-the-badge&logo=steam&logoColor=white" alt="AiliA على Steam" />
+    <img src="https://img.shields.io/badge/%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9%20%D8%B9%D9%84%D9%89-Steam-1D2832?style=for-the-badge&logo=steam&logoColor=white&labelColor=E68A2E" alt="رابط لعبة AiliA على Steam" />
   </a>
   <img src="https://img.shields.io/badge/AiliAArabicRTL-v1.5.0-2A8C82?style=for-the-badge" alt="إصدار الإضافة v1.5.0" />
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%2B1%2C036%20%D9%86%D8%B5%20%D9%81%D8%B1%D9%8A%D8%AF-D4AF37?style=for-the-badge" alt="أكثر من 1,036 نص فريد" />
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%AE%D8%B7-Amiri%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A-1E2A4A?style=for-the-badge" alt="الخط الأميري" />
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%88%D8%B6%D8%B9-Offline%20%D8%AF%D9%88%D9%86%20%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-2F6F6D?style=for-the-badge" alt="يعمل دون إنترنت" />
+</p>
+
+<p>
+  🎮 <strong>رابط اللعبة على Steam:</strong> <a href="https://store.steampowered.com/app/1677100/AiliA/">https://store.steampowered.com/app/1677100/AiliA/</a>
 </p>
 
 <p>
@@ -61,7 +67,7 @@
 
 <div align="center">
   <a href="https://github.com/SalehHassanAlali/AiliA-Arabic-Localization/releases">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8-AiliA--Arabic--Localization.zip-1B4D4F?style=for-the-badge&labelColor=D4AF37" alt="تحميل حزمة التعريب من صفحة الإصدارات" />
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8-AiliA--Arabic--Localization.zip-1D2832?style=for-the-badge&labelColor=E68A2E" alt="تحميل حزمة التعريب من صفحة الإصدارات" />
   </a>
 </div>
 
